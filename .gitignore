@@ -1,0 +1,15 @@
+# Dependencias y artefactos compilados
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Archivos temporales y del sistema
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Variables locales y caché de Vite
+.env.local
+.env.*.local
+.vite/
